@@ -1,0 +1,145 @@
+:root{
+    --primary-color: #4f9db3;
+    --primary-color-darker: #2f6f80;
+    --background-color: #e9f4f7;
+    --text-color: #2b2b2b;
+    --border-color: #d9d9d9;
+    --success-bg: #d4f8e8;
+    --success-text: #176b47;
+    --shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+*{
+    box-sizing: border-box;
+    outline: none;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary-color),
+        var(--primary-color-darker)
+    );
+
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1rem;
+    color: var(--text-color);
+}
+
+.container{
+    width: 100%;
+    max-width: 500px;
+
+    background: #fff;
+
+    padding: 40px;
+
+    border-radius: 24px;
+
+    box-shadow: var(--shadow);
+
+    animation: fadeIn 0.4s ease;
+}
+
+.container h1{
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--primary-color-darker);
+    font-size: 2rem;
+}
+
+form label{
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #444;
+}
+
+form input,
+form button{
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+}
+
+form input{
+    height: 55px;
+
+    border: 2px solid var(--border-color);
+
+    padding: 0 18px;
+
+    font-size: 1rem;
+
+    transition: all 0.25s ease;
+
+    margin-bottom: 20px;
+}
+
+form input:focus{
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(79, 157, 179, 0.2);
+}
+
+form button{
+    border: none;
+
+    background: var(--primary-color);
+
+    color: white;
+
+    font-size: 1rem;
+    font-weight: 700;
+
+    height: 55px;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+form button:hover{
+    background: var(--primary-color-darker);
+    transform: translateY(-2px);
+}
+
+form button:active{
+    transform: scale(0.98);
+}
+
+#validacao{
+    margin-top: 25px;
+
+    padding: 16px;
+
+    border-radius: 12px;
+
+    background: var(--success-bg);
+
+    color: var(--success-text);
+
+    font-weight: 600;
+
+    text-align: center;
+
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
